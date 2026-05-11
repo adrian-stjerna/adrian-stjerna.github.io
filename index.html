@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian</title>
+
+    <link rel="stylesheet" href="reset.css">
+
+    <style>
+        html, body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(230, 230, 230);
+        }
+
+        header {
+            text-align: center;
+            padding: 50px;
+            background-image: url('header-bild.jpeg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+        }
+
+        .content {
+            display: flex;
+            padding: 20px;
+            gap: 10px;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+
+        .left {
+            flex: 1;
+        }
+
+        .right {
+            width: 200px;
+            max-width: 100%;
+            background: #CCC;
+            padding: 10px;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #480963;
+        }
+
+        p {
+            margin-bottom: 10px;
+            line-height: 1.4;
+            color: rgb(44, 40, 40);
+        }
+
+        /* content is not flex on mobile sizes */
+        @media (max-width: 600px) {
+            .content {
+                flex-direction: column;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>välkommen till Adrians hemsida</h1>
+    </header>
+
+    <div class="content">
+        <div class="left">
+            <h2>Om mig</h2>
+
+            <p>
+                ipsum dolor sit amet. Dessert muffin lollipop candy canes chocolate bar marzipan ice cream jujubes. Danish oat cake tootsie roll candy lollipop gummies dragée chupa chups. Gummies sugar plum dessert sesame snaps sweet roll marshmallow. Ice cream donut jujubes lollipop topping lemon drops. Gummi bears croissant cheesecake pie fruitcake muffin jelly-o bear claw. Pudding macaroon candy canes cotton candy lemon drops shortbread shortbread. Cake fruitcake lollipop muffin bonbon apple pie shortbread bear claw.
+            </p> 
+            
+            <p>
+                Gummi bears gummi bears dragée brownie pie marzipan jelly beans toffee. Candy canes cotton candy lollipop toffee pudding. Pudding cotton candy candy canes tootsie roll topping candy canes croissant cake. Croissant jujubes cheesecake bonbon chocolate bar. Marshmallow lemon drops chupa chups cheesecake liquorice. Halvah ice cream tiramisu chocolate tiramisu oat cake pudding.
+            </p>
+            
+            <p>
+                Candy gingerbread dessert chupa chups chocolate bar chocolate bar icing candy cake. Cake pudding tiramisu apple pie macaroon brownie. Marzipan ice cream chocolate brownie sweet roll. Chocolate cake jelly-o macaroon macaroon macaroon biscuit muffin bear claw chocolate bar. Donut gummies brownie jelly oat cake cake donut candy. Chocolate powder liquorice pastry jujubes cake macaroon sweet roll cookie. Chocolate bar cake cake candy jelly cookie dragée chocolate bar. Croissant caramels candy jujubes lollipop cake cupcake tootsie roll danish. Wafer cheesecake gummies halvah cake sweet roll. Jelly-o gummies cotton candy dragée gingerbread soufflé toffee cheesecake.
+            </p>
+        </div>
+
+        <div class="right">
+            <h2>Länkar</h2>
+
+            <ul>
+                <li><a target="_blank" href="https://github.com/adrian-stjerna">GitHub</a></li>
+            </ul>
+
+        </div>
+    </div>
+</body> 
+</html>
